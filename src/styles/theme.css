@@ -1,0 +1,178 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #F8F5EF;
+  --foreground: #2E2E2E;
+  --card: #F2EDE3;
+  --card-foreground: #2E2E2E;
+  --popover: #F8F5EF;
+  --popover-foreground: #2E2E2E;
+  --primary: #0F5C4D;
+  --primary-foreground: #ffffff;
+  --secondary: #EDE8DE;
+  --secondary-foreground: #2E2E2E;
+  --muted: #E8E2D8;
+  --muted-foreground: #888070;
+  --accent: #B89B5E;
+  --accent-foreground: #2E2E2E;
+  --destructive: #c0392b;
+  --destructive-foreground: #ffffff;
+  --border: rgba(46, 46, 46, 0.09);
+  --input: transparent;
+  --input-background: #EDE8DE;
+  --switch-background: #C8BEA8;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: rgba(15, 92, 77, 0.3);
+  --chart-1: #0F5C4D;
+  --chart-2: #B89B5E;
+  --chart-3: #6B8F5E;
+  --chart-4: #8B6B4A;
+  --chart-5: #4A6B8F;
+  --radius: 0.25rem;
+  --sidebar: #EDE8DE;
+  --sidebar-foreground: #2E2E2E;
+  --sidebar-primary: #0F5C4D;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #E2DDD3;
+  --sidebar-accent-foreground: #2E2E2E;
+  --sidebar-border: rgba(46,46,46,0.09);
+  --sidebar-ring: rgba(15,92,77,0.3);
+}
+
+.dark {
+  --background: #0E1A15;
+  --foreground: #EDE8E0;
+  --card: rgba(255,255,255,0.04);
+  --card-foreground: #EDE8E0;
+  --popover: #0E1A15;
+  --popover-foreground: #EDE8E0;
+  --primary: #C9A84C;
+  --primary-foreground: #0E1A15;
+  --secondary: rgba(255,255,255,0.06);
+  --secondary-foreground: #EDE8E0;
+  --muted: rgba(255,255,255,0.06);
+  --muted-foreground: #7A8A82;
+  --accent: #C9A84C;
+  --accent-foreground: #0E1A15;
+  --destructive: #c0392b;
+  --destructive-foreground: #ffffff;
+  --border: rgba(201,168,76,0.18);
+  --input: rgba(255,255,255,0.08);
+  --input-background: rgba(255,255,255,0.06);
+  --switch-background: rgba(255,255,255,0.15);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: rgba(201,168,76,0.4);
+  --chart-1: #C9A84C;
+  --chart-2: #5C9E8F;
+  --chart-3: #8B9E5C;
+  --chart-4: #9E6B5C;
+  --chart-5: #5C6B9E;
+  --sidebar: rgba(0,0,0,0.3);
+  --sidebar-foreground: #EDE8E0;
+  --sidebar-primary: #C9A84C;
+  --sidebar-primary-foreground: #0E1A15;
+  --sidebar-accent: rgba(255,255,255,0.05);
+  --sidebar-accent-foreground: #EDE8E0;
+  --sidebar-border: rgba(201,168,76,0.18);
+  --sidebar-ring: rgba(201,168,76,0.4);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
